@@ -1,2 +1,10 @@
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
+
+ps = os.getenv("password")
+
 print("welcome to git")
-name = "praveen"
+name ="praveen"
+print(ps)
